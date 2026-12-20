@@ -20,7 +20,7 @@ export const PERSON = {
   education: [
     {
       degree: 'Bachelor of Design (B.Des) — Fashion Design',
-      place: 'SUVA',
+      place: 'DLC SUPVA',
       years: '2023 – 2027',
       status: 'Currently pursuing',
     },
