@@ -99,6 +99,14 @@ function AppRoutes() {
           }
         />
         <Route
+  path='/collections'
+  element={
+    <Suspense fallback={null}>
+      <Collections />
+    </Suspense>
+  }
+/>
+        <Route
           path='/contact'
           element={
             <Suspense fallback={null}>
