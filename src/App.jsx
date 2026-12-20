@@ -10,7 +10,7 @@ const About = lazy(() => import('./pages/About'))
 const Projects = lazy(() => import('./pages/Projects'))
 const Certifications = lazy(() => import('./pages/Certifications'))
 const Collections = lazy(() => import('./pages/Collections'))
-const Resume = lazy(() => import('./pages/Resume'))
+
 const Contact = lazy(() => import('./pages/Contact'))
 const NotFound = lazy(() => import('./pages/NotFound'))
 
@@ -99,22 +99,6 @@ function AppRoutes() {
           }
         />
         <Route
-          path='/collections'
-          element={
-            <Suspense fallback={null}>
-              <Collections />
-            </Suspense>
-          }
-        />
-        <Route
-          path='/resume'
-          element={
-            <Suspense fallback={null}>
-              <Resume />
-            </Suspense>
-          }
-        />
-        <Route
           path='/contact'
           element={
             <Suspense fallback={null}>
@@ -123,6 +107,7 @@ function AppRoutes() {
           }
         />
         <Route path='*' element={<NotFound />} />
+        
       </Routes>
     </AnimatePresence>
   )
