@@ -38,5 +38,5 @@ export const SOCIALS = [
 // The resume PDF lives in public/resume/ and is deployed under the configured
 // base path. Vite replaces import.meta.env.BASE_URL at build time (see fonts.js).
 const BASE = import.meta.env.BASE_URL.replace(/\/$/, '')
-export const RESUME_FILE = 'Charvi_Maggu_Resume.pdf'
+export const RESUME_FILE = 'charvi resume i.pdf'
 export const RESUME_URL = `${BASE}/resume/${RESUME_FILE}`
